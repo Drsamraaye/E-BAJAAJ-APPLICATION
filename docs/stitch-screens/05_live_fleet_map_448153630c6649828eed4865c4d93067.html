@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error":"#ba1a1a","inverse-primary":"#b4c5ff","primary-container":"#2563eb","surface-dim":"#cbdbf5","on-background":"#0b1c30","secondary-fixed":"#dae2fd","on-primary-fixed":"#00174b","inverse-surface":"#213145","secondary-fixed-dim":"#bec6e0","on-surface-variant":"#434655","on-tertiary-fixed":"#25005a","on-secondary-fixed":"#131b2e","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","on-tertiary":"#ffffff","surface-tint":"#0053db","surface-bright":"#f8f9ff","on-secondary":"#ffffff","background":"#f8f9ff","on-error":"#ffffff","surface-container-lowest":"#ffffff","tertiary-container":"#8343f4","secondary-container":"#dae2fd","surface-container-high":"#dce9ff","surface-container-low":"#eff4ff","on-secondary-container":"#5c647a","tertiary-fixed":"#eaddff","tertiary-fixed-dim":"#d2bbff","primary":"#004ac6","surface-container":"#e5eeff","secondary":"#565e74","surface-container-highest":"#d3e4fe","outline":"#737686","primary-fixed-dim":"#b4c5ff","on-tertiary-container":"#f7edff","primary-fixed":"#dbe1ff","on-error-container":"#93000a","on-primary":"#ffffff","surface":"#f8f9ff","error-container":"#ffdad6","inverse-on-surface":"#eaf1ff","on-surface":"#0b1c30","on-primary-fixed-variant":"#003ea8","outline-variant":"#c3c6d7","tertiary":"#6a1edb","on-tertiary-fixed-variant":"#5a00c6","on-primary-container":"#eeefff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1rem","gutter-compact":"0.75rem","margin-mobile":"1rem","space-md":"0.75rem","space-xs":"0.25rem","space-xl":"1.5rem","space-sm":"0.5rem","space-lg":"1rem","margin":"1.5rem"},"fontFamily":{"body-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-lg":["JetBrains Mono"],"label-md":["JetBrains Mono"],"body-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-sm":["JetBrains Mono"],"headline-xl":["Plus Jakarta Sans"]},"fontSize":{"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"label-md":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"500"}],"headline-xl":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest border-r border-outline-variant/40 z-50 flex flex-col justify-between select-none shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex flex-col h-[calc(100vh-68px)]"><div class="h-16 px-space-lg flex items-center gap-space-sm border-b border-outline-variant/30 flex-shrink-0"><img alt="BAJAAJ Fleet OS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WLf7BFe3A8rNtdsHBsdC-E4qd7i68eYhXnbigLfDN1WVMVOyarb1qG9Y-kMl9L3FSuSTBIw_eYexsh41YbVz4JKqVTPjIX9bekj5gnFSkXgdMVBqkz7cl6K9qbbtZhfk5jz1x6enk0vd7nsr2zKnJVtm-PMErI_txuYJJLg8IgNGjra9GclSdhbuVIQqktEqSiY2kBg-Qu9ZffERiMxxWh6cjAr4aRC6HFs93nxN7epAktqUwRrDoYVQ"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md tracking-tight text-on-surface font-bold">BAJAAJ</span><span class="px-1.5 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase font-semibold">HQ</span></div><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Jigjiga Dispatch OS</span></div></div><div class="flex-1 overflow-y-auto px-space-sm py-space-md space-y-space-md"><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span>Dashboard</span></a></nav><div class="space-y-0.5"><div class="px-space-md py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Operations</div><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold shadow-sm" data-path="live-fleet-map" href="#"><span class="material-symbols-outlined text-[18px]">map</span><span>Live Fleet Map</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="operations-radar" href="#"><span class="material-symbols-outlined text-[18px]">radar</span><span>Operations Radar</span></a></nav></div><div class="space-y-0.5"><div class="px-space-md py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Users &amp; Fleet</div><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="passengers" href="#"><span class="material-symbols-outlined text-[18px]">person</span><span>Passengers</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="drivers" href="#"><span class="material-symbols-outlined text-[18px]">airline_seat_recline_normal</span><span>Drivers</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="verification-queue" href="#"><span class="material-symbols-outlined text-[18px]">verified_user</span><span>Verification Queue</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="vehicles" href="#"><span class="material-symbols-outlined text-[18px]">electric_rickshaw</span><span>Vehicles</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="documents" href="#"><span class="material-symbols-outlined text-[18px]">description</span><span>Documents</span></a></nav></div><div class="space-y-0.5"><div class="px-space-md py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Finance</div><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="driver-subscriptions" href="#"><span class="material-symbols-outlined text-[18px]">card_membership</span><span>Driver Subscriptions</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="deposits" href="#"><span class="material-symbols-outlined text-[18px]">account_balance_wallet</span><span>Deposits</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="payments" href="#"><span class="material-symbols-outlined text-[18px]">payments</span><span>Payments</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="pricing-rules" href="#"><span class="material-symbols-outlined text-[18px]">price_change</span><span>Pricing Rules</span></a></nav></div><div class="space-y-0.5"><div class="px-space-md py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Safety &amp; Dispatch</div><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="ride-requests" href="#"><span class="material-symbols-outlined text-[18px]">ring_volume</span><span>Ride Requests</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="rides-history" href="#"><span class="material-symbols-outlined text-[18px]">history</span><span>Rides History</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="lost-and-found" href="#"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Lost &amp; Found</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="complaints" href="#"><span class="material-symbols-outlined text-[18px]">report_problem</span><span>Complaints</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="support-desk" href="#"><span class="material-symbols-outlined text-[18px]">support_agent</span><span>Support Desk</span></a></nav></div><div class="space-y-0.5"><div class="px-space-md py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">System</div><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="locations-and-geofences" href="#"><span class="material-symbols-outlined text-[18px]">share_location</span><span>Locations &amp; Geofences</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="notifications" href="#"><span class="material-symbols-outlined text-[18px]">notifications_active</span><span>Notifications</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="analytics" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="staff-and-roles" href="#"><span class="material-symbols-outlined text-[18px]">badge</span><span>Staff &amp; Roles</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="audit-logs" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Audit Logs</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>Settings</span></a></nav></div></div></div><div class="h-[68px] px-space-md border-t border-outline-variant/30 flex items-center bg-surface-container-lowest"><div class="flex items-center gap-2 w-full px-2.5 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span></span><span class="font-label-sm text-label-sm text-on-surface font-medium truncate">Gateway • 12ms • 0 dropped</span></div></div></aside><div class="pl-72 min-h-screen flex flex-col"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 px-space-lg flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-12 rounded-lg bg-surface-container-low border border-outline-variant/40 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20" placeholder="Search drivers, passengers, rides, plates, tickets (Cmd+K)..." type="search"/><kbd class="absolute right-2.5 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded border border-outline-variant font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><div class="hidden xl:flex items-center gap-space-md border-r border-outline-variant/40 pr-space-lg"><div class="flex flex-col items-end"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Active Bajaaj</span><span class="font-label-lg text-label-lg text-on-surface font-bold">1,284 <span class="text-emerald-600 font-label-sm">↑ 4%</span></span></div><div class="flex flex-col items-end"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Live Dispatch</span><span class="font-label-lg text-label-lg text-on-surface font-bold">342 req/h</span></div><div class="flex flex-col items-end"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Today's ETB</span><span class="font-label-lg text-label-lg text-primary font-bold">ETB 84,210</span></div></div><div class="flex items-center gap-space-sm"><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Operational Alerts" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-error text-on-error font-label-sm text-[9px] font-bold">3</span></button><button class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Documentation &amp; Support Desk" type="button"><span class="material-symbols-outlined text-[20px]">help</span></button></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-7JdT1Bd6lBBIGObLxZ32cMFS4h5sRJ3tTM3zHwGaF3wFdBsAomUwDObY4gSljfYmSe4CozzZg-YhTNmQZiKO3GSxQGYxdYevhJIF0TDIyRGKqF9b_PBl1m1YRF4TgXHvnPLAq8nB_PCQvmzl_RdqjVBLzSlELo5a1dAYQEjRNyCIQ0r8HBqJ8Vv0lG3tfg8o4lQ66pw_PaEaAhEDHV8hjPalAjMrAtyprn8ov1bkB4jIagZtfqei"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-surface-container-lowest"></span></div><div class="hidden md:flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface leading-tight">Operations Director</span><span class="font-label-sm text-label-sm text-outline">Jigjiga HQ Central</span></div></div></div></header><main class="flex-1 pt-16 bg-background"><div class="flex flex-col w-full h-[calc(100vh-64px)] overflow-hidden">
+<!-- Top Command HUD & Real-time Telemetry Pill Bar -->
+<header class="flex-shrink-0 bg-surface-container-lowest px-space-lg py-space-sm flex flex-wrap items-center justify-between gap-space-md shadow-sm z-30">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="p-2 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">map</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h1 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Live Fleet Map</h1>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase font-semibold">Jigjiga Zone A</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            GIS Engine 4.2 • Auto-refreshing 1000ms • WGS84 Geo-mesh
+          </p>
+</div>
+</div>
+</div>
+<!-- Telemetry Status Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto py-0.5">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface">
+<span class="flex h-2 w-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm uppercase text-outline">Online</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">3,214</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary-container/10 text-primary">
+<span class="flex h-2 w-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm uppercase font-semibold">On Ride</span>
+<span class="font-label-md text-label-md font-bold">2,140</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed">
+<span class="flex h-2 w-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase font-semibold">Available</span>
+<span class="font-label-md text-label-md font-bold">842</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container text-on-surface">
+<span class="flex h-2 w-2 rounded-full bg-tertiary-container"></span>
+<span class="font-label-sm text-label-sm uppercase font-semibold">Arriving</span>
+<span class="font-label-md text-label-md font-bold">180</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-error-container text-on-error-container animate-pulse">
+<span class="flex h-2 w-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm uppercase font-bold">Alert/SOS</span>
+<span class="font-label-md text-label-md font-bold">52</span>
+</div>
+<div class="h-6 w-px bg-outline-variant/50 mx-1"></div>
+<!-- Quick Filter Trigger -->
+<div class="relative">
+<select class="h-8 pl-3 pr-8 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none focus:ring-2 focus:ring-primary-container/30 cursor-pointer appearance-none" id="fleetStatusFilter">
+<option value="all">All Fleets (3,214)</option>
+<option value="on-ride">On Ride (2,140)</option>
+<option value="available">Available Only (842)</option>
+<option value="alerts">SOS &amp; Stalled (52)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</header>
+<!-- Interactive Dual Split Stage -->
+<div class="flex-1 flex flex-col lg:flex-row relative min-h-0 w-full overflow-hidden">
+<!-- Left Main Area: High-Contrast Slate GIS Canvas Container -->
+<div class="relative flex-1 h-full w-full bg-inverse-surface overflow-hidden select-none">
+<!-- Styled Dark Cartographic Vector Ground Layer -->
+<div class="absolute inset-0 bg-[#0d1726]">
+<!-- Vector Street Network SVG Layer -->
+<svg class="w-full h-full object-cover opacity-90" preserveaspectratio="xMidYMid slice" viewbox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="50%" id="hospitalGlow" r="50%">
+<stop offset="0%" stop-color="#2563eb" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#2563eb" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="50%" cy="50%" id="marketHeat" r="50%">
+<stop offset="0%" stop-color="#8343f4" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="#8343f4" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="50%" cy="50%" id="alertGlow" r="50%">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="0.45"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0"></stop>
+</radialgradient>
+<pattern height="60" id="cityGrid" patternunits="userSpaceOnUse" width="60">
+<path d="M 60 0 L 0 0 0 60" fill="none" stroke="#162338" stroke-width="0.7"></path>
+</pattern>
+<lineargradient id="routeGradient" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#2563eb"></stop>
+<stop offset="100%" stop-color="#b4c5ff"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Backing -->
+<rect fill="url(#cityGrid)" height="100%" width="100%"></rect>
+<!-- Heatmap Demand Concentrators -->
+<circle cx="980" cy="470" fill="url(#hospitalGlow)" r="140"></circle>
+<circle cx="580" cy="510" fill="url(#marketHeat)" r="180"></circle>
+<circle cx="1280" cy="740" fill="url(#alertGlow)" r="110"></circle>
+<!-- Primary Arterials & Boulevards -->
+<!-- Kebri Beyah Road -->
+<path d="M -100 820 C 300 760, 680 620, 1150 490 L 1750 340" fill="none" stroke="#1f3352" stroke-linecap="round" stroke-width="26"></path>
+<path d="M -100 820 C 300 760, 680 620, 1150 490 L 1750 340" fill="none" stroke="#2c4770" stroke-linecap="round" stroke-width="14"></path>
+<path d="M -100 820 C 300 760, 680 620, 1150 490 L 1750 340" fill="none" opacity="0.6" stroke="#60a5fa" stroke-dasharray="10 14" stroke-width="2"></path>
+<!-- Jigjiga Central Axis / Main Market Avenue -->
+<path d="M 600 -100 L 590 350 L 580 520 L 590 750 L 610 1100" fill="none" stroke="#223859" stroke-width="20"></path>
+<path d="M 600 -100 L 590 350 L 580 520 L 590 750 L 610 1100" fill="none" stroke="#334e75" stroke-width="10"></path>
+<!-- Stadium - University Connecting Corridor -->
+<path d="M 280 240 L 590 350 L 980 470 L 1260 210 L 1420 180" fill="none" stroke="#1e324f" stroke-width="16"></path>
+<path d="M 280 240 L 590 350 L 980 470 L 1260 210 L 1420 180" fill="none" stroke="#2b476e" stroke-width="8"></path>
+<!-- Ring Radial Roads -->
+<path d="M 150 500 C 400 200, 1000 150, 1350 400 C 1500 550, 1300 900, 800 920 C 400 930, 120 700, 150 500 Z" fill="none" stroke="#162740" stroke-dasharray="4 4" stroke-width="12"></path>
+<!-- Minor Connectors -->
+<path d="M 280 240 L 290 680 L 580 750" fill="none" stroke="#1a2d48" stroke-width="5"></path>
+<path d="M 580 520 L 980 470 L 990 850 L 590 750" fill="none" stroke="#1a2d48" stroke-width="5"></path>
+<path d="M 980 470 L 1400 680 L 1550 900" fill="none" stroke="#1a2d48" stroke-width="6"></path>
+<!-- Geofence Polygonal Zone: Central Jigjiga Congestion District -->
+<polygon fill="#2563eb" fill-opacity="0.06" points="460,320 840,290 1080,480 880,720 480,680" stroke="#2563eb" stroke-dasharray="6 6" stroke-width="2"></polygon>
+<!-- Dynamic Active Dispatch Vector Corridor: University Gate 2 -> Karamardha Hospital -->
+<g>
+<path d="M 1240 210 Q 1120 330 980 470" fill="none" id="activeRideTrack" stroke="url(#routeGradient)" stroke-dasharray="8 6" stroke-linecap="round" stroke-width="5"></path>
+<!-- Pulsing Route Nodes -->
+<circle cx="1240" cy="210" fill="#b4c5ff" r="7"></circle>
+<circle cx="980" cy="470" fill="#2563eb" r="8"></circle>
+</g>
+</svg>
+<!-- Prominent City Landmark Badges -->
+<!-- Karamardha Hospital -->
+<div class="absolute top-[46%] left-[61%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-inverse-surface/90 text-inverse-on-surface shadow-lg pointer-events-none backdrop-blur-md">
+<span class="material-symbols-outlined text-primary-fixed text-[16px]">local_hospital</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight">Karamardha Hospital</span>
+</div>
+<!-- Jigjiga Stadium -->
+<div class="absolute top-[23%] left-[17%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-inverse-surface/90 text-inverse-on-surface shadow-lg pointer-events-none backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary-fixed text-[16px]">stadium</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight">Jigjiga Stadium</span>
+</div>
+<!-- Jigjiga University Main Campus -->
+<div class="absolute top-[19%] left-[78%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-inverse-surface/90 text-inverse-on-surface shadow-lg pointer-events-none backdrop-blur-md">
+<span class="material-symbols-outlined text-tertiary-fixed text-[16px]">school</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight">Jigjiga University (Gate 2)</span>
+</div>
+<!-- Garad Wil-Waal Airport -->
+<div class="absolute top-[82%] left-[18%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-inverse-surface/90 text-inverse-on-surface shadow-lg pointer-events-none backdrop-blur-md">
+<span class="material-symbols-outlined text-outline-variant text-[16px]">flight</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight">Garad Wil-Waal Airport (JIJ)</span>
+</div>
+<!-- Main Market Hub -->
+<div class="absolute top-[52%] left-[36%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-inverse-surface/90 text-inverse-on-surface shadow-lg pointer-events-none backdrop-blur-md">
+<span class="material-symbols-outlined text-tertiary text-[16px]">storefront</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight">Main Suuq Market</span>
+</div>
+<!-- Kebri Beyah Corridor Tag -->
+<div class="absolute top-[70%] left-[54%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/20 text-on-surface-variant font-label-sm text-[10px] tracking-widest uppercase">
+          Kebri Beyah Hwy (S-3)
+        </div>
+<!-- REAL-TIME FLEET MARKERS -->
+<!-- SELECTED DRIVER MARKER (Muktar Abdi - BJ-94821 / Blue / On Ride) -->
+<div class="absolute top-[37%] left-[69%] -translate-x-1/2 -translate-y-1/2 z-20 cursor-pointer group" onclick="selectBajaaj('DRV-0941')">
+<div class="relative flex items-center justify-center">
+<!-- Pulsing Rings -->
+<span class="absolute inline-flex h-12 w-12 rounded-full bg-primary-container opacity-40 animate-ping"></span>
+<div class="relative flex items-center gap-1.5 pl-2 pr-2.5 py-1 rounded-full bg-primary-container text-on-primary-container shadow-xl transition-transform transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[16px] -rotate-45">navigation</span>
+<span class="font-label-sm text-label-sm font-bold tracking-tight">ET-3-94821</span>
+<span class="w-2 h-2 rounded-full bg-surface-bright"></span>
+</div>
+<!-- Target Reticle Indicator -->
+<div class="absolute -inset-2 border border-primary-fixed rounded-full pointer-events-none"></div>
+</div>
+<div class="absolute top-full mt-1 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] font-medium whitespace-nowrap shadow-md">
+            Muktar Warsame • 28 km/h
+          </div>
+</div>
+<!-- Available Bajaaj 1 (Green) -->
+<div class="absolute top-[49%] left-[39%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-md hover:scale-105 transition-transform">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-[10px] font-bold">BJ-2841</span>
+</div>
+</div>
+<!-- Available Bajaaj 2 (Green) -->
+<div class="absolute top-[28%] left-[24%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-md hover:scale-105 transition-transform">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-[10px] font-bold">BJ-1904</span>
+</div>
+</div>
+<!-- Available Bajaaj 3 (Green) -->
+<div class="absolute top-[63%] left-[44%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-md hover:scale-105 transition-transform">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-[10px] font-bold">BJ-6512</span>
+</div>
+</div>
+<!-- Arriving Bajaaj (Yellow) -->
+<div class="absolute top-[22%] left-[73%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface shadow-md hover:scale-105 transition-transform">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-ping"></span>
+<span class="font-label-sm text-[10px] font-bold">BJ-7719</span>
+<span class="material-symbols-outlined text-[12px] text-tertiary-container">arrow_forward</span>
+</div>
+<div class="absolute top-full mt-0.5 left-1/2 -translate-x-1/2 px-1.5 py-0.2 rounded bg-surface-container text-on-surface font-label-sm text-[9px] whitespace-nowrap">
+            Arriving (1 min)
+          </div>
+</div>
+<!-- SOS / Stalled Alert Bajaaj (Red) -->
+<div class="absolute top-[75%] left-[81%] -translate-x-1/2 -translate-y-1/2 z-20 cursor-pointer group">
+<div class="relative flex items-center justify-center">
+<span class="absolute inline-flex h-10 w-10 rounded-full bg-error opacity-75 animate-ping"></span>
+<div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error shadow-xl hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[15px]">emergency_home</span>
+<span class="font-label-sm text-label-sm font-bold">BJ-0042 [SOS]</span>
+</div>
+</div>
+<div class="absolute top-full mt-1 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-[10px] font-bold whitespace-nowrap shadow-md">
+            Impact Sensor Trigger
+          </div>
+</div>
+<!-- Active Bajaaj In-Transit 2 (Blue) -->
+<div class="absolute top-[58%] left-[28%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container shadow-md">
+<span class="material-symbols-outlined text-[13px] rotate-45">navigation</span>
+<span class="font-label-sm text-[10px] font-bold">BJ-4102</span>
+</div>
+</div>
+<!-- Active Bajaaj In-Transit 3 (Blue) -->
+<div class="absolute top-[42%] left-[48%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container shadow-md">
+<span class="material-symbols-outlined text-[13px] rotate-90">navigation</span>
+<span class="font-label-sm text-[10px] font-bold">BJ-8830</span>
+</div>
+</div>
+</div>
+<!-- Floating Map Top Action Toolbar -->
+<div class="absolute top-4 left-4 right-4 flex flex-wrap items-center justify-between pointer-events-none gap-2 z-30">
+<!-- Floating Search Omnibar -->
+<div class="pointer-events-auto flex items-center bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-lg px-3 py-1.5 gap-2 max-w-sm w-full">
+<span class="material-symbols-outlined text-outline text-[18px]">search</span>
+<input class="bg-transparent text-body-sm font-body-sm text-on-surface focus:outline-none w-full placeholder:text-outline" placeholder="Locate Bajaaj plate, landmark, driver name..." type="text" value="Karamardha - University Corridor"/>
+<button class="p-1 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors" title="Clear Search">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Layer Floating Toggles -->
+<div class="pointer-events-auto flex items-center bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-lg p-1 gap-1">
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-medium transition-colors" title="Toggle Live Traffic Layer">
+<span class="material-symbols-outlined text-[16px]">traffic</span>
+<span>Traffic</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-on-surface hover:bg-surface-container-low font-label-sm text-label-sm font-medium transition-colors" title="Toggle Surge Demand Heatmap">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+<span>Heatmap</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-on-surface hover:bg-surface-container-low font-label-sm text-label-sm font-medium transition-colors" title="Toggle Municipal Geofences">
+<span class="material-symbols-outlined text-[16px]">polyline</span>
+<span>Geofences</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-on-surface hover:bg-surface-container-low font-label-sm text-label-sm font-medium transition-colors" title="High Demand Zones">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>Surge Zones</span>
+</button>
+</div>
+</div>
+<!-- Floating Map Zoom & Position Controls -->
+<div class="absolute bottom-6 left-4 flex flex-col gap-1.5 pointer-events-auto z-30">
+<div class="flex flex-col bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-lg overflow-hidden">
+<button class="p-2 text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-center" title="Zoom In">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="h-px bg-outline-variant/40"></div>
+<button class="p-2 text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-center" title="Zoom Out">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+</div>
+<button class="p-2 bg-surface-container-lowest/95 backdrop-blur-md text-on-surface hover:bg-surface-container-low rounded-xl shadow-lg transition-colors flex items-center justify-center" title="Recenter on Jigjiga HQ">
+<span class="material-symbols-outlined text-[20px] text-primary">my_location</span>
+</button>
+</div>
+<!-- Floating Map Legend Indicator -->
+<div class="absolute bottom-6 right-4 hidden sm:flex items-center gap-3 px-3 py-1.5 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-md text-on-surface pointer-events-none z-30">
+<div class="flex items-center gap-1.5 font-label-sm text-[11px]">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span>Available</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-[11px]">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span>On Trip</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-[11px]">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span>
+<span>Pickup</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-[11px]">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span>Incident</span>
+</div>
+</div>
+</div>
+<!-- Right Side: Dedicated Driver Detail Inspector Panel -->
+<aside class="w-full lg:w-[420px] xl:w-[460px] flex-shrink-0 bg-surface-container-lowest flex flex-col h-full overflow-y-auto shadow-xl z-40">
+<!-- Panel Header: Selection Meta & Controls -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between gap-space-sm flex-shrink-0">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold tracking-wider uppercase">Live Inspector</span>
+<span class="font-label-sm text-label-sm text-outline">Telemetry Synced</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="Lock View On Driver">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="Share Driver Feed">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="Minimize Panel">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-lg flex-1">
+<!-- Driver Profile Card & Identity -->
+<div class="p-space-md rounded-xl bg-surface-container-low/60 shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="relative flex-shrink-0">
+<img class="w-16 h-16 rounded-xl object-cover shadow-sm" data-alt="Portrait photo of Muktar Abdi Warsame, a professional Ethiopian Bajaj driver in his late twenties wearing a clean navy polo shirt, bright daylight smiling outdoors in Jigjiga city center, vibrant authentic municipal transit style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEB2EU2DT6qsoPYeRNNirZuViGzzHfis07C7ZY_v3x-ecUsvmDHT9Ov8jpDEFWjRhV4SuU7nSaTp3AeQiLJ2AfG7NHr20q3G2XH3BG0wjUZsu87Cj7kwb0ESChfKezqaBXvHdEF8kHxTiae5Mc4_QHUwVey7GZi27ich5mkb1JudjNqPpaColAy9XfRMfF-rkxFVWfLz64OUh8BUubgKgxAjePdlsoi_y9HdaQJ9xbP6mRpqH6CGiQ"/>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container text-[10px] font-bold" title="Verified Badge">✓</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface truncate">Muktar Abdi Warsame</h2>
+</div>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm text-outline font-semibold">ID: DRV-0941</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-0.5 text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.9 <span class="text-outline font-normal">(1,842 rides)</span>
+</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary">call</span>
+<span class="font-label-sm text-label-sm font-semibold">+251 91 578 3921</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-on-surface font-label-sm text-[9px] uppercase">Telebirr Link</span>
+</div>
+</div>
+</div>
+<!-- Vehicle Specs Row -->
+<div class="p-2.5 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[22px] text-primary">electric_rickshaw</span>
+<div class="truncate">
+<p class="font-body-sm text-body-sm font-semibold text-on-surface truncate">Bajaj RE Compact 4S</p>
+<p class="font-label-sm text-label-sm text-outline">Royal Blue • Yellow Vinyl Hardtop</p>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">ET-3-94821 SO</span>
+</div>
+</div>
+<!-- Live Trip Status Banner -->
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-primary-container text-on-primary-container shadow-sm">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-surface-bright opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-surface-bright"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wide">ON RIDE (Trip #RID-98214)</span>
+</div>
+<span class="font-label-sm text-label-sm opacity-90">Matched via Algorithmic Radar</span>
+</div>
+</div>
+<!-- Real-time Performance & Subscription Grid -->
+<div class="grid grid-cols-3 gap-2">
+<div class="p-3 rounded-xl bg-surface-container-low text-center flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Today's Rides</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface mt-1">14</span>
+<span class="font-label-sm text-[10px] text-primary">Target: 18</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-low text-center flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Daily ETB</span>
+<span class="font-headline-md text-headline-md font-bold text-primary mt-1">1,420</span>
+<span class="font-label-sm text-[10px] text-outline">Net: 1,320 ETB</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-low text-center flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Daily Pass</span>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-1">ACTIVE</span>
+<span class="font-label-sm text-[10px] text-secondary">Expires 14h 22m</span>
+</div>
+</div>
+<!-- Live Route Details Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface tracking-wider">Active Journey Waypoints</span>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-semibold">Speed: 28 km/h</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-bold">ETA: 4 mins</span>
+</div>
+</div>
+<!-- Timeline Waypoints -->
+<div class="relative pl-6 flex flex-col gap-4 before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-outline-variant/60">
+<!-- Origin -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-3 h-3 rounded-full bg-primary-container ring-4 ring-surface-container-lowest"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Pickup Point (Completed 11:42 AM)</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Jigjiga University Gate 2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Passenger: Dr. Guled Farah (+251 92 110 9482)</span>
+</div>
+</div>
+<!-- Destination -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-lowest"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">Destination Drop-off</span>
+<span class="font-body-md text-body-md font-bold text-on-surface">Karamardha Hospital Main Entrance</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Est. Fare: 110 ETB (Metered Standard)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Telemetry Diagnostic Mini-Tab & Sensor Status -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-outline">OBD-II &amp; Sensor Telemetry</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span> Live Link
+            </span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-primary">speed</span>
+<div>
+<p class="font-label-sm text-[10px] text-outline">Velocity</p>
+<p class="font-label-md text-label-md font-bold text-on-surface">Normal</p>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-primary">satellite_alt</span>
+<div>
+<p class="font-label-sm text-[10px] text-outline">GPS Lock</p>
+<p class="font-label-md text-label-md font-bold text-on-surface">99.8%</p>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-secondary">battery_charging_full</span>
+<div>
+<p class="font-label-sm text-[10px] text-outline">Device Bat</p>
+<p class="font-label-md text-label-md font-bold text-on-surface">88%</p>
+</div>
+</div>
+</div>
+<!-- Micro Event Log Strip -->
+<div class="mt-2 text-on-surface-variant font-label-sm text-[11px] space-y-1">
+<div class="flex items-center justify-between">
+<span>11:43:10 • Geofence check: Zone A Central</span>
+<span class="text-primary font-semibold">PASS</span>
+</div>
+<div class="flex items-center justify-between">
+<span>11:42:04 • Trip started at University Gate 2</span>
+<span class="text-outline">ACK</span>
+</div>
+</div>
+</div>
+<!-- Action Command Buttons -->
+<div class="flex flex-col gap-2 mt-auto pt-2">
+<div class="grid grid-cols-2 gap-2">
+<button class="h-10 px-3 rounded-lg bg-primary text-on-primary font-body-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-sm hover:opacity-95 transition-opacity" onclick="alert('Centering live telemetry stream on DRV-0941')">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+<span>Track Live GPS</span>
+</button>
+<button class="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-sm hover:bg-surface-container transition-colors" onclick="alert('Initiating encrypted VoIP gateway call to Muktar (+251915783921)...')">
+<span class="material-symbols-outlined text-[18px] text-primary">phone_in_talk</span>
+<span>Call Driver (VoIP)</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button class="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-sm hover:bg-surface-container transition-colors" onclick="prompt('Enter broadcast message to Muktar Abdi:')">
+<span class="material-symbols-outlined text-[18px] text-outline">sms</span>
+<span>Message Driver</span>
+</button>
+<button class="h-10 px-3 rounded-lg bg-error text-on-error font-body-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-sm hover:opacity-95 transition-opacity" onclick="confirm('CRITICAL ACTION: Trigger emergency engine kill-switch and suspend Driver DRV-0941 immediately?') &amp;&amp; alert('Kill command transmitted. Vehicle immobilized in safe mode.')">
+<span class="material-symbols-outlined text-[18px]">power_settings_new</span>
+<span>Emergency Kill Switch</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<script>
+  function selectBajaaj(driverId) {
+    console.log("Selected Bajaaj:", driverId);
+  }
+</script></main></div></body></html>

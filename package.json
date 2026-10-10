@@ -1,0 +1,12 @@
+{
+  "name": "bajaaj",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:test": "bash supabase/tests/run.sh"
+  }
+}

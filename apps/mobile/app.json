@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Bajaaj",
+    "slug": "bajaaj",
+    "scheme": "bajaaj",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-router",
+        {
+          "sitemap": false
+        }
+      ],
+      "expo-location",
+      "expo-secure-store"
+    ],
+    "android": {
+      "package": "com.bajaaj.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "bajaaj"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.bajaaj.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Bajaaj needs your location to find nearby drivers and rides.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Drivers need background location so passengers can see them en route.",
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "bajaaj"
+            ]
+          }
+        ]
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "router": {
+        "origin": false,
+        "sitemap": false
+      },
+      "eas": {
+        "projectId": "a1c944cb-3108-4313-8af4-94eb9b7e579a"
+      }
+    },
+    "owner": "guiledpro1"
+  }
+}
